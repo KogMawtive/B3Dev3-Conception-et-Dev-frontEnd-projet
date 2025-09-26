@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreamFlix</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" type="module" defer></script>
+</head>
+<body>
+  <header>
+    <div id="logo">StreamFlix</div>
+    <nav>
+      <ul>
+        <li><a href="#" data-section="home">Accueil</a></li>
+        <li><a href="#" data-section="movies">Films</a></li>
+        <li><a href="#" data-section="series">Séries</a></li>
+      </ul>
+    </nav>
+    <form id="search-form" role="search" aria-label="Rechercher un film">
+      <input type="text" id="search-input" placeholder="Rechercher..." aria-label="Recherche">
+      <button type="submit">🔍</button>
+    </form>
+  </header>
+
+  <main>
+    <!-- Carrousel d'affiches -->
+    <section id="hero-carousel" aria-label="Films populaires">
+      <div class="carousel-track"></div>
+    </section>
+
+    <!-- Section tendances -->
+    <section id="movies-container" aria-label="Tendances actuelles">
+      <h2>Tendances actuelles</h2>
+      <div class="movies-row"></div>
+    </section>
+  </main>
+</body>
+</html>

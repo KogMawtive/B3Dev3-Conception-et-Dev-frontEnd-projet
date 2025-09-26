@@ -1,0 +1,155 @@
+/* ----- Reset ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #141414;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/* ----- Header ----- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+#logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e50914;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+nav a:hover {
+  color: #e50914;
+}
+#search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+#search-input {
+  padding: 0.3rem;
+  border: none;
+  border-radius: 4px;
+}
+
+/* ----- Carrousel ----- */
+#hero-carousel {
+  margin: 1rem 0;
+  overflow: hidden;
+  position: relative;
+}
+.carousel-track {
+  display: flex;
+  gap: 1rem;
+  animation: scroll 20s linear infinite;
+}
+.carousel-track img {
+  max-height: 250px;
+  border-radius: 8px;
+}
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ----- Section films ----- */
+#movies-container {
+  padding: 1rem 2rem;
+}
+.movies-row {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+}
+.movie-card {
+  min-width: 150px;
+  max-width: 150px;
+  background: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+.movie-card img {
+  width: 100%;
+  display: block;
+  border-bottom: 1px solid #333;
+}
+.movie-card h3 {
+  font-size: 0.9rem;
+  margin: 0.3rem;
+}
+.movie-card p {
+  font-size: 0.8rem;
+  color: #bbb;
+  margin: 0.3rem;
+}
+.movie-description {
+  display: none;
+  font-size: 0.75rem;
+  color: #ddd;
+  padding: 0.5rem;
+  text-align: left;
+}
+.movie-card:hover {
+  transform: scale(1.2);
+  z-index: 5;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+.movie-card:hover .movie-description {
+  display: block;
+}
+
+/* ----- Page détails ----- */
+#details-container {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  margin: 2rem;
+  color: #fff;
+}
+#details-container img {
+  max-width: 300px;
+  border-radius: 8px;
+}
+#details-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#details-container p {
+  font-size: 1rem;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+#details-container button {
+  padding: 0.8rem 1.5rem;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+#details-container button:hover {
+  background: #f6121d;
+}
